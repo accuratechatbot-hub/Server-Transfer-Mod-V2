@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="servertransfer"
+version="1.0.0"
+displayName="Server Transfer"
+description='''
+Adds /transfer so players can be sent from this server to any other multiplayer server.
+Must also be installed on the client, since Minecraft 1.20.1 has no built-in transfer packet.
+'''
+# Lets players join without matching versions, and lets this client join vanilla servers.
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.servertransfer]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.servertransfer]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
